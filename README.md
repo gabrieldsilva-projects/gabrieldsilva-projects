@@ -23,7 +23,7 @@ Atuo na área de TI, com suporte e infraestrutura, e estou aprofundando meus con
 
 ### 📚 Aprendizado atual
 
-- Fundamentos de programação em Python
+- Construindo o **`UserRegistrataion`**, um sistema de cadastro e consulta de usuários.
 - Programação POO em Java.
 - Banco de dados.
 - Organização de código e boas práticas de desenvolvimento.
