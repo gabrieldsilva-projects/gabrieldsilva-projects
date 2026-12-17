@@ -1,6 +1,6 @@
 # 👨🏾‍💻 Gabriel da Silva
 
-*Desenvolvedor Júnior | Estudante de TADS*
+*Desenvolvedor em desenvolvimento | Estudante de TADS*
 
 Olá! Sou Gabriel da Silva, tenho 19 anos e sou de Limeira/SP.
 
